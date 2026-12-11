@@ -1,0 +1,16 @@
+Adams
+88
+Baker
+92
+Clark
+75
+Davis
+64
+Evans
+99
+Foster
+81
+Green
+70
+Harris
+85
